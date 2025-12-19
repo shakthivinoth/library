@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RIT Library Login</title>
+
+    <style>
+        /* BACKGROUND IMAGE */
+        body.login-bg {
+            background-image: url("images/rit.jpg"); /* Updated image path */
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            animation: fadeIn 1.2s ease-in-out;
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        /* DARK OVERLAY */
+        .overlay {
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.45);
+            top: 0;
+            left: 0;
+            z-index: 1;
+        }
+
+        /* LOGIN BOX */
+        .login-page-box {
+            width: 400px;
+            background: rgba(255,255,255,0.15);
+            padding: 45px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 0 25px rgba(0,0,0,0.4);
+            backdrop-filter: blur(8px);
+            position: relative;
+            z-index: 2;
+            animation: slideDown 1s ease;
+        }
+
+        h2 {
+            color: white;
+            margin-bottom: 20px;
+            font-size: 26px;
+        }
+
+        input, select {
+            width: 90%;
+            padding: 12px;
+            margin: 10px 0;
+            border-radius: 6px;
+            border: 2px solid transparent;
+            font-size: 15px;
+            outline: none;
+        }
+
+        input:focus, select:focus {
+            border-color: #ffbd59;
+            box-shadow: 0 0 12px #ffbd59;
+            transition: 0.3s;
+        }
+
+        .login-submit {
+            width: 95%;
+            padding: 12px;
+            margin-top: 12px;
+            background: #ffbd59;
+            color: black;
+            font-weight: bold;
+            border: none;
+            border-radius: 6px;
+            font-size: 17px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .login-submit:hover {
+            transform: scale(1.05);
+            background: #ffcf7c;
+        }
+
+        .error {
+            color: #ff9b9b;
+            margin-top: 10px;
+            font-size: 15px;
+            font-weight: bold;
+        }
+
+        @keyframes fadeIn {
+            from { opacity:0; }
+            to { opacity:1; }
+        }
+
+        @keyframes slideDown {
+            from { transform: translateY(-40px); opacity:0; }
+            to { transform: translateY(0); opacity:1; }
+        }
+    </style>
+</head>
+
+<body class="login-bg">
+
+    <div class="overlay"></div>
+
+    <div class="login-page-box">
+        <h2>RIT Library Login 📚</h2>
+
+        <select id="role">
+            <option value="hod">HOD Login</option>
+            <option value="admin">Admin Login</option>
+            <option value="ja">Junior Assistant Login</option>
+            <option value="staff">Staff Login</option>
+            <option value="student">Student Login</option>
+        </select>
+
+        <input type="text" id="user" placeholder="Enter Username">
+        <input type="password" id="pass" placeholder="Enter Password">
+
+        <button class="login-submit" onclick="checkLogin()">Login</button>
+
+        <p id="message" class="error"></p>
+    </div>
+
+    <script>
+        function checkLogin() {
+            let role = document.getElementById("role").value;
+            let user = document.getElementById("user").value;
+            let pass = document.getElementById("pass").value;
+
+            const accounts = {
+                hod: { username: "hod", password: "hod123" },
+                admin: { username: "admin", password: "admin123" },
+                ja: { username: "ja", password: "ja123" },
+                staff: { username: "staff", password: "staff123" },
+                student: { username: "student", password: "student123" }
+            };
+
+            if (user === accounts[role].username && pass === accounts[role].password) {
+                window.location.href = "homepage.html";
+            } else {
+                document.getElementById("message").innerText =
+                "Invalid Username or Password!";
+            }
+        }
+    </script>
+
+</body>
+</html>

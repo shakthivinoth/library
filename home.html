@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RIT Digital Library | CSBS</title>
+    <link rel="stylesheet" href="home.css">
+    <script defer src="home.js"></script>
+</head>
+
+<body>
+
+    <!-- ====================== NAVBAR ====================== -->
+    <header class="navbar fade-in">
+        <div class="logo">
+            <img src="rit-logo.png" alt="RIT Logo">
+            <h2>CSBS Digital Library</h2>
+        </div>
+
+        <ul class="nav-links">
+            <li class="active">Home</li>
+            <li onclick="scrollToSection('about')">About</li>
+            <li onclick="scrollToSection('stats')">Statistics</li>
+            <li onclick="scrollToSection('slider')">Books</li>
+            <li onclick="scrollToSection('footer')">Contact</li>
+        </ul>
+
+        <button class="theme-btn" id="themeToggle">🌙 Dark</button>
+        <button class="login-btn" onclick="window.location.href='login.html'">Login</button>
+    </header>
+
+
+
+    <!-- ====================== HERO ====================== -->
+    <section class="hero zoom-in">
+        <h1>Welcome to <span>RIT CSBS</span> Digital Library</h1>
+        <p>Smart learning, technology-driven education, and unlimited knowledge.</p>
+        <button class="explore-btn" onclick="scrollToSection('slider')">Explore Books</button>
+    </section>
+
+
+
+    <!-- ====================== ANIMATED BOOK SLIDER ====================== -->
+    <section id="slider" class="book-slider fade-in-up">
+
+        <h2>Recommended Books</h2>
+
+        <div class="slide-container">
+            <div class="slide"><img src="book1.jpg"><p>Programming in C</p></div>
+            <div class="slide"><img src="book2.jpg"><p>DSA Made Easy</p></div>
+            <div class="slide"><img src="book3.jpg"><p>Python Crash Course</p></div>
+            <div class="slide"><img src="book4.jpg"><p>Clean Code</p></div>
+        </div>
+
+    </section>
+
+
+
+    <!-- ====================== STATISTICS ====================== -->
+    <section id="stats" class="stats-box fade-in-up">
+
+        <div class="card">
+            <h2>10,000+</h2>
+            <p>Total Books</p>
+        </div>
+
+        <div class="card">
+            <h2>1,200+</h2>
+            <p>Research Papers</p>
+        </div>
+
+        <div class="card">
+            <h2>550+</h2>
+            <p>Online Journals</p>
+        </div>
+
+        <div class="card">
+            <h2>24/7</h2>
+            <p>Access</p>
+        </div>
+
+    </section>
+
+
+
+    <!-- ====================== ABOUT ====================== -->
+    <section id="about" class="about fade-in-up">
+        <div class="about-text">
+            <h2>About The CSBS Library</h2>
+            <p>
+                Designed for advanced learners and innovators in Computer Science 
+                and Business Systems, our library delivers modern academic resources
+                including digital archives, online journals, coding books, research
+                papers, and project data.
+            </p>
+        </div>
+
+        <img src="library.jpg" class="about-img">
+    </section>
+
+
+
+    <!-- ====================== FOOTER ====================== -->
+    <footer id="footer" class="footer fade-in">
+        <p>© 2025 Ramco Institute of Technology | CSBS Library System</p>
+    </footer>
+
+</body>
+</html>

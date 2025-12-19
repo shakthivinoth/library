@@ -1,0 +1,90 @@
+/* ✨ GLOBAL PAGE FADE IN */
+body {
+    animation: fadeInPage 0.8s ease-in-out;
+}
+
+@keyframes fadeInPage {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* ✨ SIDEBAR SLIDE IN */
+.sidebar {
+    animation: slideSidebar 0.6s ease-in-out;
+}
+
+@keyframes slideSidebar {
+    from { transform: translateX(-120px); opacity: 0; }
+    to { transform: translateX(0); opacity: 1; }
+}
+
+/* ✨ RIGHT PANEL SLIDE IN */
+.right-preview {
+    animation: slideRight 0.8s ease-in-out;
+}
+
+@keyframes slideRight {
+    from { transform: translateX(120px); opacity: 0; }
+    to { transform: translateX(0); opacity: 1; }
+}
+
+/* ✨ TOP BAR FADE + SLIDE */
+.top-bar {
+    animation: fadeDown 0.6s ease-in-out;
+}
+
+@keyframes fadeDown {
+    from { transform: translateY(-15px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+/* ✨ WELCOME CARD GLOW */
+.welcome-box {
+    animation: welcomePop 0.7s ease-in-out;
+    transition: 0.3s;
+}
+
+@keyframes welcomePop {
+    from { transform: scale(0.94); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+.welcome-box:hover {
+    box-shadow: 0 12px 22px rgba(0,0,0,0.15);
+    transform: scale(1.01);
+}
+
+/* ✨ BOOK CARD HOVER UPGRADE */
+.book-card {
+    transition: 0.3s ease;
+}
+
+.book-card:hover {
+    transform: translateY(-10px) scale(1.04);
+    box-shadow: 0 14px 28px rgba(0,0,0,0.18);
+}
+
+/* ✨ BUTTON ANIMATION */
+button {
+    transition: 0.3s ease;
+}
+
+button:hover {
+    transform: scale(1.07);
+    background: #ffd280;
+}
+
+/* ✨ SEARCH BAR FOCUS */
+.top-bar input:focus {
+    transform: scale(1.03);
+    box-shadow: 0 0 8px rgba(255,165,0,0.4);
+}
+
+/* ✨ SIDEBAR HOVER GLOW */
+.sidebar a {
+    transition: 0.3s;
+}
+
+.sidebar a:hover {
+    transform: translateX(6px);
+}

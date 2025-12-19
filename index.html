@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RIT Library Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script src="script.js" defer></script>
+</head>
+<body class="dashboard-page">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar fade-left">
+        <h2 class="logo-title">📚 Library</h2>
+
+        <ul class="menu">
+            <li class="active">🏠 Dashboard</li>
+            <li>📁 Category</li>
+            <li>📖 My Library</li>
+            <li>⬇️ Download</li>
+            <li>⭐ Favorite</li>
+            <li>⚙️ Setting</li>
+            <li>❓ Help</li>
+        </ul>
+
+        <button class="logout">Log Out</button>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-box fade-in">
+
+        <header class="search-bar slide-down">
+            <input type="text" placeholder="Search book name, author, edition...">
+            <div class="profile">
+                <img src="profile.jpg" alt="">
+                <span id="profileName">Department of CSBS</span>
+            </div>
+        </header>
+
+        <!-- WELCOME BOX -->
+        <section class="welcome-box zoom-in">
+            <div>
+                <h2>Welcome Back! 👋</h2>
+                <p>Explore the best collection of books and journals</p>
+                <button class="btn-latest btn-ripple">Show latest</button>
+            </div>
+            <img src="welcome.png" class="welcome-img">
+        </section>
+
+        <!-- RECOMMENDED SECTION -->
+        <section class="book-section">
+            <h3>🔥 Recommended For You</h3>
+
+            <div class="book-grid">
+                <div class="book-card pop">
+                    <img src="book1.jpg">
+                    <h4>Programming in C</h4>
+                    <p>Ritchie – 2005</p>
+                    <span>⭐⭐⭐⭐⭐</span>
+                </div>
+
+                <div class="book-card pop">
+                    <img src="book2.jpg">
+                    <h4>DSA Made Easy</h4>
+                    <p>Narasimha – 2013</p>
+                    <span>⭐⭐⭐⭐⭐</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- POPULAR NOW -->
+        <section class="book-section">
+            <h3>📌 Popular Now</h3>
+
+            <div class="book-grid">
+
+                <div class="book-card pop">
+                    <img src="book3.jpg">
+                    <h4>Python Crash Course</h4>
+                    <p>Eric Matthes</p>
+                    <span>⭐⭐⭐⭐⭐</span>
+                </div>
+
+                <div class="book-card pop">
+                    <img src="book4.jpg">
+                    <h4>Clean Code</h4>
+                    <p>Robert Martin</p>
+                    <span>⭐⭐⭐⭐⭐</span>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- BOOK PREVIEW PANEL -->
+    <aside class="preview fade-right">
+        <img src="book1.jpg" class="cover">
+        <h2>Programming in C</h2>
+        <p>Ritchie & Kernighan</p>
+
+        <div class="details">
+            <span>500 Pages</span>
+            <span>2005</span>
+            <span>⭐⭐⭐⭐⭐</span>
+        </div>
+
+        <p class="desc">
+            Learn fundamentals of the C language with clear
+            programs and examples used in universities worldwide.
+        </p>
+
+        <button class="btn-read btn-ripple">Read</button>
+    </aside>
+
+</body>
+</html>
